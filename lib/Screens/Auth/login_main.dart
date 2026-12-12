@@ -7,6 +7,7 @@ import 'package:do_it/CustomWidgets/app_text.dart';
 import 'package:do_it/CustomWidgets/app_button.dart';
 import 'package:do_it/Screens/Auth/signup.dart';
 import 'package:do_it/Screens/Auth/forgot_password.dart';
+import 'package:do_it/Screens/home/navigaton_bar.dart';
 
 class LoginMain extends StatefulWidget {
   const LoginMain({super.key});
@@ -109,7 +110,10 @@ class _LoginMainState extends State<LoginMain> {
                   ),
                   AppButton(
                     text: "Sign in",
-                    onPressed: () {},
+                    onPressed: () {
+                      Navigator.push(context,
+                          MaterialPageRoute(builder: (_)=> AppNavigationBar()));
+                    },
                     fontWeight: FontWeight.w700,
                     fontSize: 18,
                   ),

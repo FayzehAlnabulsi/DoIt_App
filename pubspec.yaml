@@ -53,6 +53,7 @@ dependencies:
   toastification: ^3.0.3
   persistent_bottom_nav_bar: ^6.2.1
   shimmer_animation: ^2.2.2
+  circle_nav_bar: ^2.2.0
 dev_dependencies:
   flutter_test:
     sdk: flutter

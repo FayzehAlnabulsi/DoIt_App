@@ -8,8 +8,9 @@ import 'package:do_it/models/data_handeler_model.dart';
 import 'package:do_it/models/user_model.dart';
 
 class ProviderClass extends ChangeNotifier {
-
   DataHandle<User?> user = DataHandle(result: AppConstants.initial);
+
+  bool enableNotification = true;
 
   Future<ResultHandler?> signUp({
     required String fullName,
@@ -41,5 +42,10 @@ class ProviderClass extends ChangeNotifier {
       handler.isSuccessful = json.decode(data)['success'];
       return handler;
     }
+  }
+
+  void changeReceiveNotifications({required bool value}) {
+    enableNotification = value;
+    notifyListeners();
   }
 }

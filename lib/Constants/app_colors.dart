@@ -10,6 +10,7 @@ class AppColor{
   static Color get black => const Color(0xFF000000);
   static Color get textColor => const Color(0xFF43433E);
   static Color get darkGray => const Color(0xFF626262);
+  static Color get brownGrey => const Color(0xFF999985);
   static Color get lightGrey => const Color(0xFF92937F);
   static Color get primaryColor => const Color(0xFF5280B2);
   static Color get secondaryColor => const Color(0xFFD0E54A);
